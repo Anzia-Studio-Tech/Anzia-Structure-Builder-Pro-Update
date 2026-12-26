@@ -1,8 +1,8 @@
 {
-  "version": "1.0.2",
+  "version": "1.0.3",
   "release_date": "2026-12-26",
   "min_sketchup_version": "2021",
-  "download_url": "https://github.com/Anzia-Studio-Tech/Anzia-Structure-Builder-Pro-Update/releases/download/v1.0.2/anzia_structure_builder_pro_v1_0_2.rbz",
-  "file_name": "anzia_structure_builder_pro_v1_0_2.rbz",
+  "download_url": "https://github.com/Anzia-Studio-Tech/Anzia-Structure-Builder-Pro-Update/releases/download/v1.0.3/anzia_structure_builder_pro_v1_0_3.rbz",
+  "file_name": "anzia_structure_builder_pro_v1_0_3.rbz",
   "changelog": "Rilis pertama Anzia Structure Builder Pro.\n\n- Grid, Footing, Foundation & Half Foundation Builder\n- Beam, Column, Slab & Stairs Builder\n- Wall, Draw Wall & Framed Wall Builder\n- Doors & Windows Generator\n- Ceiling, Hole & Cut-Fill Builder\n- Truss, Metal Deck, Cover Roof & Profile Roof Builder\n- Steel & Bolt Builder\n- Mirror Clone & Cut Object\n- Quantity Calculation: volume, analisa harga, RAB, rekap, export PDF/Excel\n- Lisensi per perangkat & update otomatis"
 }
